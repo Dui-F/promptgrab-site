@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PromptGrab privacy policy and Chrome Web Store data use disclosure.">
+  <title>PromptGrab Privacy Policy</title>
+  <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #101512;
+      --muted: #5e685f;
+      --line: #d9dfd7;
+      --paper: #fbfaf5;
+      --accent: #23633f;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Inter, "Segoe UI", system-ui, sans-serif;
+      line-height: 1.65;
+    }
+
+    main {
+      width: min(880px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 48px 0 72px;
+    }
+
+    a {
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .back-link {
+      display: inline-flex;
+      margin-bottom: 28px;
+      text-decoration: none;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(34px, 6vw, 58px);
+      line-height: 1;
+      letter-spacing: 0;
+    }
+
+    h2 {
+      margin: 34px 0 10px;
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+      font-size: 22px;
+      line-height: 1.2;
+      letter-spacing: 0;
+    }
+
+    p,
+    li {
+      font-size: 16px;
+    }
+
+    .updated {
+      margin: 0 0 28px;
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    strong {
+      color: var(--ink);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back-link" href="index.html">Back to PromptGrab</a>
+    <h1>PromptGrab Privacy Policy</h1>
+    <p class="updated">Last updated: June 14, 2026</p>
+
+    <p>
+      PromptGrab is a local-first Chrome extension for finding, copying, saving,
+      and organizing reusable AI prompts from web pages. This policy explains
+      what the extension stores, why it uses Chrome permissions, and how your
+      data is handled.
+    </p>
+
+    <h2>Single Purpose</h2>
+    <p>
+      PromptGrab's single purpose is to help users capture and reuse AI prompts
+      they choose to keep from X/Twitter pages and from the current page after a
+      user action.
+    </p>
+
+    <h2>Data PromptGrab Handles</h2>
+    <p>
+      When you copy or save a detected prompt, PromptGrab may store the prompt
+      text, source page URL, page title, source host, prompt type, platform
+      hints, detection score, timestamps, and nearby preview media references
+      such as image URLs, video poster URLs, or direct video URLs available on
+      the source page.
+    </p>
+    <p>
+      PromptGrab may read page text and nearby media on supported X/Twitter
+      pages for automatic detection. On other pages, it reads page content only
+      after you click the extension and choose to scan the current page.
+    </p>
+
+    <h2>Local Storage</h2>
+    <p>
+      Saved prompts are stored locally in your browser with Chrome local storage.
+      The library page may also store a local folder handle in IndexedDB when
+      you explicitly choose a folder for local sync. JSON exports and folder sync
+      files are written only after you request them.
+    </p>
+    <p>
+      When preview images or videos are displayed, your browser may request those
+      media files from the original source host. PromptGrab does not receive a
+      copy of those requests or files.
+    </p>
+
+    <h2>Website Analytics</h2>
+    <p>
+      The public PromptGrab marketing website may use Google Analytics 4 after a
+      valid measurement ID is configured. Google Analytics helps us understand
+      aggregate website traffic, such as page views, referrers, browser and
+      device information, and approximate geography. This analytics tag is used
+      on the website only and is not included in the Chrome extension package.
+    </p>
+
+    <h2>Extension Usage Analytics</h2>
+    <p>
+      The current Chrome extension package does not send extension usage events
+      to Google Analytics 4. PromptGrab may add aggregate extension analytics in a
+      future version only after updating the extension permissions and this policy.
+    </p>
+    <p>
+      If extension analytics is added later, it will not include prompt text,
+      source URLs, page titles, page content, or saved media URLs.
+    </p>
+
+    <h2>No Cloud Uploads or Sales</h2>
+    <p>
+      PromptGrab does not create an account, sell user data, send saved prompts
+      to advertising services, or upload browsing content to a PromptGrab server.
+      PromptGrab does not allow humans to read your saved prompt library.
+    </p>
+
+    <h2>Permissions</h2>
+    <ul>
+      <li><strong>activeTab:</strong> lets PromptGrab open the saved-prompt sidebar on the current page after you click the extension.</li>
+      <li><strong>scripting:</strong> injects the local detector and highlight UI into X/Twitter pages, or the saved-prompt sidebar into the current page after a user action.</li>
+      <li><strong>storage:</strong> saves prompts and settings locally in Chrome.</li>
+      <li><strong>downloads:</strong> exports your saved prompt library as a JSON file when you request it.</li>
+      <li><strong>x.com and twitter.com host access:</strong> enables automatic prompt detection on X/Twitter pages, where prompt sharing is a core supported workflow.</li>
+    </ul>
+
+    <h2>Limited Use Disclosure</h2>
+    <p>
+      PromptGrab uses data obtained through Chrome extension permissions only to
+      provide or improve its prompt capture and local library features. The use
+      of information received from Google APIs will adhere to the Chrome Web
+      Store User Data Policy, including the Limited Use requirements.
+    </p>
+
+    <h2>Deleting Your Data</h2>
+    <p>
+      You can delete saved prompts from the PromptGrab library. You can also
+      remove all locally stored extension data by uninstalling the extension or
+      clearing the extension's Chrome site data.
+    </p>
+  </main>
+</body>
+</html>
